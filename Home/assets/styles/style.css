@@ -1,0 +1,878 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+.container {
+    width: 1440px;
+    margin: 0 auto;
+    background-color: white;
+    flex-wrap: wrap;
+}
+
+.navbar {
+    /* background-color: brown; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 60px 24px;
+}
+
+.change-section {
+    display: flex;
+    font-size: 18px;
+    gap: 36px;
+    /* color: ; */
+}
+
+.change-section a:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+}
+
+.change-section-2 {
+    display: flex;
+    font-size: 18px;
+    gap: 40px;
+}
+
+.change-section-2 a:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+}
+
+.line-1 {
+    height: 1px;
+    width: 100%;
+    background-color: silver;
+    margin-bottom: 20px;
+}
+
+.hero-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px 25px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo h2:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+    cursor: pointer;
+}
+
+.hero-input input {
+    width: 312px;
+    height: 34px;
+    border-radius: 24px;
+    border: 1px solid silver;
+}
+.hero-input i {
+    cursor: pointer;
+}
+
+.hero-input i:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+}
+
+.hero-links {
+    display: flex;
+    gap: 40px;
+    font-size: 18px;
+}
+
+.hero-links a:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+}
+
+.hero-icon {
+    display: flex;
+    font-size: 18px;
+    gap: 24px;
+}
+
+.hero-icon i:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+    cursor: pointer;
+}
+
+.images-1 {
+    display: flex;
+    padding: 0px 55px;
+    gap: 15px;
+    height: 770px;
+    font-family: sans-serif;
+}
+
+.image-1 {
+    position: relative;
+    flex: 2;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.image-1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.img-1 {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: white;
+}
+
+.img-1 .title {
+    font-size: 70px;
+    line-height: 1;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.img-1 button {
+    background: black;
+    color: white;
+    width: 280px;
+    height: 50px;
+    padding: 12px 25px;
+    border-radius: 24px;
+    border: none;
+    cursor: pointer;
+}
+
+.img-1 button:hover {
+    scale: 1.1;
+    transition: 0.3s;
+    border: 2px solid white;
+}
+
+.img-2 p {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.image-2 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    /* font-size: 40px; */
+}
+
+.sub-box {
+    position: relative;
+    flex: 1;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.sub-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.side-title {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 40px;
+    font-weight: 500;
+    color: black;
+    z-index: 2;
+}
+
+.images-2 {
+    display: flex;
+    padding: 0px 55px;
+    margin-top: 10px;
+}
+
+.text-1 {
+    font-size: 55px;
+    margin-bottom: 24px;
+    margin-top: 40px;
+}
+
+.text-2 p {
+    width: 295px;
+    font-size: 18px;
+    color: #121212;
+    margin-bottom: 42px;
+}
+
+.btn button {
+    height: 50px;
+    width: 280px;
+    border-radius: 24px;
+    border: 1px solid black;
+    background-color: white;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    background-color: silver;
+    color: white;
+}
+
+.line-2 {
+    /* margin-left: 50px; */
+    height: 1px;
+    width: 100%;
+    /* color: black; */
+    background-color: silver;
+    margin-top: 20px;
+}
+
+.hero-3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 38px 60px 0px 50px;
+}
+
+.text-3 {
+    font-size: 30px;
+}
+
+.text-3 p:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    color: silver;
+    cursor: pointer;
+}
+
+.btn-2 {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-2 button {
+    height: 50px;
+    width: 115px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 32px;
+}
+
+.btn-2 span button {
+    background-color: black;
+    /* border: 1px solid white; */
+    color: white;
+}
+
+.btn-2 button:hover {
+    scale: 1.1;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: silver;
+    color: white;
+}
+
+.hero-4 img {
+    border-radius: 32px;
+}
+
+.hero-4 {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 40px 0px 30px;
+    gap: 10px;
+}
+
+.hero-4 h4 {
+    font-size: 24px;
+}
+
+.hero-4 p {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.hero-4 img {
+    margin-bottom: 10px;
+}
+
+
+.hero-4 img:hover {
+    scale: 1.02;
+    transition: 0.3s;
+}
+
+
+.heart {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.heart span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: silver;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    /* color: white; */
+}
+
+.heart span i:hover {
+    color: white;
+}
+
+.heart span:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    background-color: #F15353;
+    color: white;
+    cursor: pointer;
+
+}
+
+.favorite span i {
+    color: white;
+}
+
+.favorite span {
+    background-color: #F15353;
+}
+
+.hero-5 img {
+    border-radius: 32px;
+}
+
+.hero-5 {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px 0px 30px;
+    gap: 10px;
+}
+
+.hero-5 h4 {
+    font-size: 24px;
+}
+
+.hero-5 p {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.hero-5 img {
+    margin-bottom: 10px;
+}
+
+
+.hero-5 img:hover {
+    scale: 1.02;
+    transition: 0.3s;
+}
+
+
+.heart-2 {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+.heart-2 span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: silver;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    /* color: white; */
+}
+
+.heart-2 span i:hover {
+    color: white;
+}
+
+.heart-2 span:hover {
+    scale: 1.2;
+    transition: 0.3s;
+    background-color: #F15353;
+    /* color: white; */
+    cursor: pointer;
+
+}
+
+.favorite-2 span i {
+    color: white;
+}
+
+.favorite-2 span {
+    background-color: #F15353;
+}
+
+.line-3 {
+    /* margin-left: 50px; */
+    display: flex;
+    justify-content: center;
+    height: 1px;
+    width: 100%;
+    /* color: black; */
+    background-color: silver;
+    margin-top: 32px;
+    /* margin-bottom: 40px; */
+}
+
+.hero-6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0px 0px 30px;  
+}
+
+.text-4 {
+    font-size: 60px;
+}
+
+.text-4 p:hover {
+    scale: 1.1;
+    transition: 0.3s;
+    color: silver;
+    cursor: pointer;
+}
+
+.btn-3 button {
+    height: 60px;
+    width: 180px;
+    margin-bottom: 10px;
+    border-radius: 32px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.btn-4 button {
+    height: 60px;
+    width: 160px;
+    border-radius: 32px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.red1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: red;
+    border-radius: 50%;
+}
+
+.one:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: red;
+    /* color: white; */
+}
+
+.one p:hover {
+    color: white;
+} 
+
+button p {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 30px;
+    font-size: 18px;
+}
+
+.lime1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: lime;
+    border-radius: 50%;
+}
+
+.two:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: lime;
+}
+
+.two p:hover {
+    color: white;
+} 
+
+.navy1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: navy;
+    border-radius: 50%;
+}
+
+.three:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: navy;
+}
+
+.three p:hover {
+    color: white;
+} 
+
+.white1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 50%;
+}
+
+.four:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sky1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: skyblue;
+    border-radius: 50%;
+}
+
+.five:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: skyblue;
+}
+
+.five p:hover {
+    color: white;
+} 
+
+.purple1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: purple;
+    border-radius: 50%;
+}
+
+.six:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: purple;
+}
+
+.six p:hover {
+    color: white;
+} 
+
+.pink1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: pink;
+    border-radius: 50%;
+}
+
+.seven:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: pink;
+}
+
+.seven p:hover {
+    color: white;
+} 
+
+.yellow1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+
+.eight:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: yellow;
+}
+
+.eight p:hover {
+    color: white;
+} 
+
+.btn-4 span button {
+    width: 180px;
+}
+
+.dark1 {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    margin-top: -7px;
+    margin-left: 5px;
+    height: 33px;
+    width: 33px;
+    background-color: darkgreen;
+    border-radius: 50%;
+}
+
+.nine:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    cursor: pointer;
+    background-color: darkgreen;
+}
+
+.nine p:hover {
+    color: white;
+}
+
+.testimoni-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    
+}
+
+.testimoni-img img {
+    border-radius: 40px;
+    height: 560px;
+    width: 1400px;
+    margin-bottom: 40px;
+}
+
+.line-4 {
+    height: 1px;
+    width: 100%;
+    background-color: silver;
+}
+
+.hero-8 {
+    padding: 40px 0px 0px 30px;  
+}
+
+.text-5 {
+    font-size: 60px;
+}
+
+.text-5 p:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    color: silver;
+    cursor: pointer;
+}
+
+.love-phone-return {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 56px;
+    /* flex: start; */
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background-color: black;
+    margin-bottom: 24px;
+}
+
+.big-text {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.small-text {
+    font-size: 18px;
+}
+
+.hero-9 {
+    padding: 40px 0px 0px 30px;  
+    /* margin-top: 40px; */
+}
+
+.text-6 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.all-hero-9 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.clothes-img img {
+    width: 655px;
+    height: 370px;
+    border-radius: 40px;
+}
+
+.text-7 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.text-8 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.img-btn button {
+    height: 50px;
+    width: 170px;
+    border: 1px solid black;
+    border-radius: 32px;
+    background-color: white;
+}
+
+.img-btn button:hover {
+    scale: 1.1;
+    transition: 0.3s;
+    color: white;
+    background-color: silver;
+    cursor: pointer;
+}
+
+.all-footer {
+    margin-top: 120px;
+    background-color: black;
+    padding: 60px 60px 60px 60px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* color: white; */
+}
+
+.footer-logo h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 18px;
+    color: silver;
+    /* margin-bottom: 25px; */
+}
+
+.footer-input input {
+    height: 45px;
+    /* gap: 20px; */
+    width: 250px;
+    border-radius: 32px;
+    border: 1px solid white;
+    background-color: black;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.footer-input button {
+    height: 45px;
+    width: 105px;
+    border-radius: 32px;
+    border: 1px solid white;
+}
+
+.footer-input button:hover {
+    scale: 1.03;
+    transition: 0.3s;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+.popular-menu-other {
+    display: flex;
+    gap: 120px;
+    /* margin-top: 16px; */
+}
+
+.normal-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.footer-links p {
+    color: silver;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.footer-links p:hover {
+    scale: 1.05;
+    transition: 0.3s;
+    color: white;
+    cursor: pointer;
+}
